@@ -1,0 +1,68 @@
+{
+  "title": "On the roadmap",
+  "intro": "Planned for after the features above, in our next milestone and beyond. Plans can change as we hear from churches.",
+  "groups": [
+    {
+      "title": "For donors",
+      "items": [
+        {
+          "title": "Give from a bank account",
+          "text": "Bank transfers (ACH) straight from a checking account, which cost your church less in fees than cards."
+        },
+        {
+          "title": "Apple Pay and Google Pay",
+          "text": "Give with a tap on a phone, with no card number to type."
+        },
+        {
+          "title": "Change a recurring gift",
+          "text": "Donors raise the amount or switch cards without canceling and starting over."
+        },
+        {
+          "title": "Recurring gifts split between ministries",
+          "text": "A monthly gift shared across funds, split the same way every time."
+        },
+        {
+          "title": "Update a reissued card",
+          "text": "A new expiry date on the same card, without losing the gifts set up on it."
+        },
+        {
+          "title": "Even easier sign-in",
+          "text": "Fewer steps and plainer wording for donors who aren't comfortable with technology."
+        }
+      ]
+    },
+    {
+      "title": "For your church",
+      "items": [
+        {
+          "title": "Your giving page, your brand",
+          "text": "Your colors, fonts and images, so donors know they're in the right place."
+        },
+        {
+          "title": "Donor insights",
+          "text": "Top givers, canceled recurring gifts and donors who've stopped giving, so you know who to reach out to."
+        },
+        {
+          "title": "Pledges",
+          "text": "Track what members commit to, such as a building campaign, against what they've given."
+        },
+        {
+          "title": "Households and fuller donor records",
+          "text": "Link a couple's records, and keep phone numbers, addresses and more for each donor."
+        },
+        {
+          "title": "In-person givers without email",
+          "text": "Record cash and checks from members with no email, and handle a member who has passed away with care."
+        },
+        {
+          "title": "Refund reasons and records",
+          "text": "Every refund keeps its reason and a log, and the donor is emailed. Disputed card gifts are tracked too."
+        },
+        {
+          "title": "Your church app, after each gift",
+          "text": "A link to your church's app on the thank-you page."
+        }
+      ]
+    }
+  ]
+}

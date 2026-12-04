@@ -1,0 +1,853 @@
+{
+ "kicker": "Coming soon",
+ "title": "What’s new in Paradise Payments",
+ "tagline": "The features on their way to your church next",
+ "version": "v3.53.13-1-g1bba08f",
+ "cut": "coming",
+ "recordedAt": "2026-12-04T19:08:53.284Z",
+ "view": {
+  "width": 1280,
+  "height": 720
+ },
+ "chapters": [
+  {
+   "id": "find-church",
+   "title": "Find your church",
+   "summary": "Donors find their church’s giving page from anywhere on the site.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "881f9c085189",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "A new member wants to give, but doesn’t have the link.",
+     "hold": 2400
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 755,
+      "y": 20,
+      "w": 36,
+      "h": 24,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > header:nth-child(1) > div:nth-child(2) > nav:nth-child(2) > a:nth-child(2)"
+     }
+    },
+    {
+     "do": "say",
+     "text": "She looks up her church by name…",
+     "hold": 1600
+    },
+    {
+     "do": "show",
+     "screen": "6535c05976b5",
+     "scroll": 0
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 368,
+      "y": 212,
+      "w": 544,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(2) > section:nth-child(2) > input:nth-child(2)"
+     },
+     "text": "Hope"
+    },
+    {
+     "do": "show",
+     "screen": "87735cb35041",
+     "scroll": 0
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 433,
+      "y": 275,
+      "w": 148,
+      "h": 24,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(2) > section:nth-child(2) > div:nth-child(3) > ul:nth-child(1) > li:nth-child(1) > a:nth-child(1) > span:nth-child(2) > span:nth-child(1)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "…and lands on its own giving page. Nothing to install, no account to set up first.",
+     "hold": 3200
+    }
+   ]
+  },
+  {
+   "id": "split-gift",
+   "title": "One gift, several ministries",
+   "summary": "Split one gift between ministries, right on the giving page.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "b44a5218cf9d",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Uma wants to give $60, split between two ministries.",
+     "hold": 2400
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 433,
+      "y": 283,
+      "w": 414,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > div:nth-child(2) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "text": "60"
+    },
+    {
+     "do": "show",
+     "screen": "3dbd6833c3ba",
+     "scroll": 0
+    },
+    {
+     "do": "scroll",
+     "to": 5
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 433,
+      "y": 387,
+      "w": 193,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > button:nth-child(4)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "ad7c6ed0364e",
+     "scroll": 5
+    },
+    {
+     "do": "say",
+     "text": "She splits it right on the giving page…",
+     "hold": 1400
+    },
+    {
+     "do": "scroll",
+     "to": 0
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 719,
+      "y": 287,
+      "w": 128,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > fieldset:nth-child(2) > div:nth-child(2) > label:nth-child(2) > input:nth-child(2)"
+     },
+     "text": "40"
+    },
+    {
+     "do": "show",
+     "screen": "e9374127d4d3",
+     "scroll": 0
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 433,
+      "y": 331,
+      "w": 278,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > fieldset:nth-child(2) > div:nth-child(3) > label:nth-child(1) > select:nth-child(2)"
+     },
+     "label": "Food Pantry"
+    },
+    {
+     "do": "show",
+     "screen": "9d71275210e7",
+     "scroll": 0
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 719,
+      "y": 331,
+      "w": 128,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > fieldset:nth-child(2) > div:nth-child(3) > label:nth-child(2) > input:nth-child(2)"
+     },
+     "text": "20"
+    },
+    {
+     "do": "show",
+     "screen": "0067f4cf2b0a",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…$40 to the general fund and $20 to the food pantry. One gift.",
+     "hold": 2800
+    },
+    {
+     "do": "scroll",
+     "to": 49
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 433,
+      "y": 423,
+      "w": 414,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "Each ministry is credited its share in the church’s books.",
+     "hold": 2600
+    }
+   ]
+  },
+  {
+   "id": "donor-receipts",
+   "title": "Any receipt, any time",
+   "summary": "Every gift’s details and a PDF receipt, without calling the office.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "33eed409147e",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Uma needs a receipt for a gift from last summer.",
+     "hold": 2400
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 1156,
+      "y": 232,
+      "w": 55,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(9) > div:nth-child(7) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "53147eea96a2",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Every gift opens to its details: fund, card, date.",
+     "hold": 2400
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 405,
+      "y": 477,
+      "w": 249,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(48) > div:nth-child(2) > div:nth-child(2) > button:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "And one click downloads its receipt. No call to the office.",
+     "hold": 2800
+    },
+    {
+     "do": "show",
+     "screen": "4d36c0516e30",
+     "scroll": 0
+    }
+   ]
+  },
+  {
+   "id": "donor-wallet",
+   "title": "Cards, named their way",
+   "summary": "Donors name their saved cards, so they know which one they give with.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "055abc44a6ef",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Donors keep their cards in one place.",
+     "hold": 2200
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 456,
+      "y": 233,
+      "w": 176,
+      "h": 125,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "36d53454d8fb",
+     "scroll": 0
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 416,
+      "y": 394,
+      "w": 448,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > form:nth-child(2) > div:nth-child(2) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "text": "Tithe card"
+    },
+    {
+     "do": "show",
+     "screen": "da5d942d98a8",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "They can name each card, so they know which one they give with.",
+     "hold": 2800
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 416,
+      "y": 470,
+      "w": 448,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > form:nth-child(2) > button:nth-child(4)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "b02f6e527a7c",
+     "scroll": 0
+    }
+   ]
+  },
+  {
+   "id": "donors",
+   "title": "Cash and checks, too",
+   "summary": "Record the offering plate so every gift is in one place.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "e3eb15f8f980",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Not every gift is online. Sunday’s offering plate counts too.",
+     "hold": 2800
+    },
+    {
+     "do": "say",
+     "text": "Rachel finds the donor by name…",
+     "hold": 1400
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 32,
+      "y": 202,
+      "w": 320,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > input:nth-child(2)"
+     },
+     "text": "Abigail"
+    },
+    {
+     "do": "show",
+     "screen": "b20deb908145",
+     "scroll": 0
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 384,
+      "y": 308,
+      "w": 356,
+      "h": 24,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > a:nth-child(5) > div:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "644386d4912b",
+     "scroll": 0
+    },
+    {
+     "do": "show",
+     "screen": "8943354027db",
+     "scroll": 0
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 1028,
+      "y": 94,
+      "w": 220,
+      "h": 34,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > button:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "0a4a49cfb5d7",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Abigail gave $100 in Sunday’s plate. Rachel records it…",
+     "hold": 2400
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 416,
+      "y": 277,
+      "w": 448,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > form:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "text": "1042"
+    },
+    {
+     "do": "show",
+     "screen": "3a27df866f97",
+     "scroll": 0
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 416,
+      "y": 349,
+      "w": 448,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > form:nth-child(1) > div:nth-child(2) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "text": "100"
+    },
+    {
+     "do": "show",
+     "screen": "c379caf1aa24",
+     "scroll": 0
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 416,
+      "y": 413,
+      "w": 448,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > select:nth-child(1)"
+     },
+     "label": "General Fund"
+    },
+    {
+     "do": "show",
+     "screen": "aa45d566e06a",
+     "scroll": 0
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 416,
+      "y": 521,
+      "w": 448,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > form:nth-child(1) > button:nth-child(5)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "19a65b96a0ef",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "She checks it once more before it’s recorded…",
+     "hold": 2000
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 770,
+      "y": 419,
+      "w": 105,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > button:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "4398685cf2c9",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…and it counts in Abigail’s giving and her year-end statement, like any online gift.",
+     "hold": 3400
+    }
+   ]
+  },
+  {
+   "id": "records-find",
+   "title": "Find any gift",
+   "summary": "Search Records by donor or check number, with the total for any filter.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "68700fd4dc9c",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "The bookkeeper asks about check #1042 from Sunday.",
+     "hold": 2400
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 371,
+      "y": 148,
+      "w": 176,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > input:nth-child(2)"
+     },
+     "text": "1042"
+    },
+    {
+     "do": "show",
+     "screen": "962a088d6804",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Rachel types the number and the gift is right there…",
+     "hold": 2600
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 69,
+      "y": 344,
+      "w": 102,
+      "h": 24,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(4) > div:nth-child(1) > div:nth-child(8) > div:nth-child(1) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "46294aeb5a51",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…with everything about it, one click away.",
+     "hold": 2400
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 32,
+      "y": 258,
+      "w": 366,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(3) > span:nth-child(1)"
+     },
+     "hold": 1800
+    },
+    {
+     "do": "say",
+     "text": "And a total for any dates and filters, so the deposit matches.",
+     "hold": 2800
+    }
+   ]
+  },
+  {
+   "id": "refund",
+   "title": "Refunds in two clicks",
+   "summary": "A mistaken gift refunded straight from Records.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "68700fd4dc9c",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Sofia calls: she gave twice by mistake. Rachel finds her gift in Records…",
+     "hold": 2800
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 371,
+      "y": 148,
+      "w": 176,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > input:nth-child(2)"
+     },
+     "text": "Sofia"
+    },
+    {
+     "do": "show",
+     "screen": "7468d089ab87",
+     "scroll": 0
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 69,
+      "y": 411,
+      "w": 102,
+      "h": 24,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(4) > div:nth-child(1) > div:nth-child(10) > div:nth-child(1) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "6605f205c55b",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…opens it, and Refund is right there.",
+     "hold": 1400
+    },
+    {
+     "do": "scroll",
+     "to": 41
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 351,
+      "y": 492,
+      "w": 56,
+      "h": 44,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(4) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > button:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "423a2a660d8c",
+     "scroll": 41
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 745,
+      "y": 505,
+      "w": 130,
+      "h": 34,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(4) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > div:nth-child(3) > div:nth-child(2) > div:nth-child(2) > div:nth-child(4) > button:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "One more click sends Sofia’s money back, and the gift stops counting in her totals.",
+     "hold": 3200
+    },
+    {
+     "do": "show",
+     "screen": "e4fbdb8d9c18",
+     "scroll": 41
+    }
+   ]
+  },
+  {
+   "id": "donor-notes",
+   "title": "Notes on each donor",
+   "summary": "What the office knows about a donor, kept with their giving.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "e3eb15f8f980",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "What the office knows about a donor shouldn’t live on sticky notes.",
+     "hold": 2800
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 32,
+      "y": 202,
+      "w": 320,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > input:nth-child(2)"
+     },
+     "text": "Ethan"
+    },
+    {
+     "do": "show",
+     "screen": "776f6fb5f500",
+     "scroll": 0
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 385,
+      "y": 308,
+      "w": 354,
+      "h": 24,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > a:nth-child(5) > div:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "e6dc3be2151a",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Staff can keep notes on a donor, right beside their giving.",
+     "hold": 2600
+    },
+    {
+     "do": "scroll",
+     "to": 367
+    },
+    {
+     "do": "scroll",
+     "to": 297
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 49,
+      "y": 644,
+      "w": 1182,
+      "h": 90,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > textarea:nth-child(2)"
+     },
+     "text": "Thanked by Pastor John for the building fund gift."
+    },
+    {
+     "do": "show",
+     "screen": "1b2c0b701b3e",
+     "scroll": 297
+    },
+    {
+     "do": "scroll",
+     "to": 367
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 1115,
+      "y": 738,
+      "w": 116,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) > button:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "So whoever picks up the phone knows the story.",
+     "hold": 2600
+    }
+   ]
+  },
+  {
+   "id": "church-details",
+   "title": "Your church, your details",
+   "summary": "Contact details and funds, kept up to date by your own staff.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "b95ee7ab6fa1",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Your staff keep the church’s details current, no support ticket needed.",
+     "hold": 3000
+    },
+    {
+     "do": "scroll",
+     "to": 675
+    },
+    {
+     "do": "say",
+     "text": "Starting a missions fund? Rachel adds it here…",
+     "hold": 2000
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 401,
+      "y": 1049,
+      "w": 438,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > ul:nth-child(2) > li:nth-child(4) > div:nth-child(1) > input:nth-child(1)"
+     },
+     "text": "Missions"
+    },
+    {
+     "do": "show",
+     "screen": "60b0412205b4",
+     "scroll": 675
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 843,
+      "y": 1049,
+      "w": 36,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > ul:nth-child(2) > li:nth-child(4) > button:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "e1ebcd7707cc",
+     "scroll": 675
+    },
+    {
+     "do": "say",
+     "text": "…and it’s on the giving page for every donor.",
+     "hold": 2600
+    },
+    {
+     "do": "scroll",
+     "to": 856
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 668,
+      "y": 1501,
+      "w": 211,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(1) > form:nth-child(2) > div:nth-child(10) > button:nth-child(1)"
+     },
+     "hold": 1600
+    }
+   ]
+  }
+ ],
+ "durationMs": 188113,
+ "music": "“Carefree” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+ "musicFile": "music.webm"
+}
