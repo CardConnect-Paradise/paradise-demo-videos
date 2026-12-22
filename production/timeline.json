@@ -1,0 +1,915 @@
+{
+ "title": "Paradise Payments",
+ "tagline": "Online giving that works for your church and your people",
+ "version": "v4.44.15",
+ "cut": "main",
+ "recordedAt": "2026-12-22T22:25:56.762Z",
+ "view": {
+  "width": 1280,
+  "height": 720
+ },
+ "chapters": [
+  {
+   "id": "giving-page",
+   "title": "Giving in under a minute",
+   "summary": "A full gift: amount, ministry, saved card, receipt.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "ff84ea2ea3f4",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Uma gives to Hope Fellowship. Watch the whole gift, start to finish.",
+     "hold": 2800
+    },
+    {
+     "do": "say",
+     "text": "She types an amount and picks the ministry: the food pantry.",
+     "hold": 1600
+    },
+    {
+     "do": "scroll",
+     "to": 55
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 433,
+      "y": 429,
+      "w": 414,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(4) > form:nth-child(1) > div:nth-child(2) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "text": "50"
+    },
+    {
+     "do": "show",
+     "screen": "df66712d232f",
+     "scroll": 55
+    },
+    {
+     "do": "scroll",
+     "to": 119
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 433,
+      "y": 493,
+      "w": 414,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(4) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > select:nth-child(1)"
+     },
+     "label": "Food Pantry"
+    },
+    {
+     "do": "show",
+     "screen": "fccdf2823b57",
+     "scroll": 119
+    },
+    {
+     "do": "say",
+     "text": "Monthly giving is one tap. Today she gives once.",
+     "hold": 1600
+    },
+    {
+     "do": "scroll",
+     "to": 179
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 433,
+      "y": 561,
+      "w": 414,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(4) > form:nth-child(1) > div:nth-child(5) > div:nth-child(1)"
+     },
+     "hold": 1400
+    },
+    {
+     "do": "scroll",
+     "to": 203
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 434,
+      "y": 582,
+      "w": 206,
+      "h": 26,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(4) > form:nth-child(1) > div:nth-child(5) > div:nth-child(2) > label:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "e778fcf9858a",
+     "scroll": 203
+    },
+    {
+     "do": "scroll",
+     "to": 213
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 433,
+      "y": 625,
+      "w": 414,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(4) > form:nth-child(1) > button:nth-child(6)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "f4d692b7988b",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "She checks exactly what she’s giving before anything is charged.",
+     "hold": 2800
+    },
+    {
+     "do": "say",
+     "text": "Her card is saved, so there’s no card number to type again.",
+     "hold": 1800
+    },
+    {
+     "do": "scroll",
+     "to": 241
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 639,
+      "y": 616,
+      "w": 80,
+      "h": 35,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > div:nth-child(4) > div:nth-child(3) > div:nth-child(1) > button:nth-child(2) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "scroll",
+     "to": 384
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 590,
+      "y": 788,
+      "w": 100,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > main:nth-child(1) > div:nth-child(2) > form:nth-child(1) > div:nth-child(5) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "ae0980ea60a2",
+     "scroll": 384
+    },
+    {
+     "do": "show",
+     "screen": "4963e8d2ad4b",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Done. $50 to the food pantry, in under a minute.",
+     "hold": 2600
+    },
+    {
+     "do": "say",
+     "text": "Her receipt is emailed at once, and the church sees the gift right away.",
+     "hold": 1600
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 416,
+      "y": 437,
+      "w": 448,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > p:nth-child(3)"
+     },
+     "hold": 1800
+    }
+   ]
+  },
+  {
+   "id": "donor-history",
+   "title": "Receipts on demand",
+   "summary": "Every gift and its receipt, without calling the office.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "f1d8bbc1b82a",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Every donor gets their own giving home.",
+     "hold": 2200
+    },
+    {
+     "do": "say",
+     "text": "The gift she just made is already here.",
+     "hold": 1200
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 49,
+      "y": 255,
+      "w": 123,
+      "h": 28,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "Her whole history, at every church she supports…",
+     "hold": 1400
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 553,
+      "y": 259,
+      "w": 62,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > a:nth-child(2)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "147952a79661",
+     "scroll": 0
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 1156,
+      "y": 232,
+      "w": 55,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(9) > div:nth-child(7) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "37846c547ffd",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…and any receipt in one click. No more “can you resend my receipt?” emails.",
+     "hold": 3200
+    },
+    {
+     "do": "show",
+     "screen": "147952a79661",
+     "scroll": 0
+    }
+   ]
+  },
+  {
+   "id": "recurring-update",
+   "title": "Change a gift, don’t cancel it",
+   "summary": "Donors change a recurring gift’s amount, fund, schedule or card in one place.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "2e4a457e487b",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Uma got a raise and wants to give more each week, without starting over.",
+     "hold": 2800
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 216,
+      "y": 235,
+      "w": 89,
+      "h": 22,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(8) > div:nth-child(2) > div:nth-child(3) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "8cf4fb0e86ca",
+     "scroll": 0,
+     "inner": [
+      {
+       "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > form:nth-child(2) > div:nth-child(3) > div:nth-child(3) > div:nth-child(1)",
+       "top": 0,
+       "left": 192
+      }
+     ]
+    },
+    {
+     "do": "say",
+     "text": "One Update button changes everything about the gift…",
+     "hold": 2400
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 480,
+      "y": 125,
+      "w": 320,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > form:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "text": "15"
+    },
+    {
+     "do": "show",
+     "screen": "aa3e7616f58e",
+     "scroll": 0,
+     "inner": [
+      {
+       "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > form:nth-child(2) > div:nth-child(3) > div:nth-child(3) > div:nth-child(1)",
+       "top": 0,
+       "left": 192
+      }
+     ]
+    },
+    {
+     "do": "say",
+     "text": "…the amount, the ministry, how often…",
+     "hold": 1800
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 480,
+      "y": 305,
+      "w": 320,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > form:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > select:nth-child(1)"
+     },
+     "hold": 1400
+    },
+    {
+     "do": "say",
+     "text": "…and the card it’s on, all in one place.",
+     "hold": 1800
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 480,
+      "y": 333,
+      "w": 320,
+      "h": 54,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(11) > div:nth-child(2) > form:nth-child(2) > div:nth-child(3) > fieldset:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "Nothing to cancel and set up again, so no missed weeks for the church.",
+     "hold": 3000
+    },
+    {
+     "do": "show",
+     "screen": "d83606655fb8",
+     "scroll": 0
+    }
+   ]
+  },
+  {
+   "id": "church-dashboard",
+   "title": "Your giving, live",
+   "summary": "Every gift the moment it comes in, and who gave it.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "8152e7bdb05a",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Now the church’s side. Rachel runs the office at Hope Fellowship.",
+     "hold": 2800
+    },
+    {
+     "do": "say",
+     "text": "Uma’s gift to the food pantry is already on her dashboard.",
+     "hold": 1400
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 49,
+      "y": 277,
+      "w": 123,
+      "h": 28,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > h2:nth-child(1)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "One click shows who gave it…",
+     "hold": 1200
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 49,
+      "y": 321,
+      "w": 152,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1) > div:nth-child(1) > div:nth-child(1) > span:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "c8419847c03f",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…their giving health, this year and every gift.",
+     "hold": 2800
+    },
+    {
+     "do": "scroll",
+     "to": 400
+    }
+   ]
+  },
+  {
+   "id": "records",
+   "title": "Every gift, sorted for you",
+   "summary": "Filter, sort and export every gift for your bookkeeper.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "7bf6328d8f47",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Records holds every gift to the church, however it was given.",
+     "hold": 2800
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 700,
+      "y": 148,
+      "w": 166,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > select:nth-child(4)"
+     },
+     "label": "Bank transfer"
+    },
+    {
+     "do": "show",
+     "screen": "9459fdb40215",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Just the bank transfers…",
+     "hold": 1800
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 874,
+      "y": 148,
+      "w": 208,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > select:nth-child(5)"
+     },
+     "label": "Pending bank transfers"
+    },
+    {
+     "do": "show",
+     "screen": "b40a12ccbe05",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "…or the ones still on their way, so the books always match.",
+     "hold": 2800
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 874,
+      "y": 148,
+      "w": 208,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > select:nth-child(5)"
+     },
+     "label": "All statuses"
+    },
+    {
+     "do": "show",
+     "screen": "9459fdb40215",
+     "scroll": 0
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 700,
+      "y": 148,
+      "w": 166,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > select:nth-child(4)"
+     },
+     "label": "All payment types"
+    },
+    {
+     "do": "show",
+     "screen": "7bf6328d8f47",
+     "scroll": 0
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 32,
+      "y": 188,
+      "w": 180,
+      "h": 32,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > select:nth-child(6)"
+     },
+     "label": "Amount: high to low"
+    },
+    {
+     "do": "show",
+     "screen": "c60d9d67d94a",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Largest gifts first, in one click.",
+     "hold": 2200
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 32,
+      "y": 228,
+      "w": 155,
+      "h": 30,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > span:nth-child(2) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "e91fba04c976",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "And Export hands your bookkeeper a spreadsheet.",
+     "hold": 2600
+    }
+   ]
+  },
+  {
+   "id": "branded-page",
+   "title": "Your giving page, your look",
+   "summary": "Your colors, font and welcome on the giving page, so donors know it’s you.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "9280581be8c7",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Your giving page should look like your church, not like a payment company.",
+     "hold": 3000
+    },
+    {
+     "do": "say",
+     "text": "Rachel picks Hope’s own colors…",
+     "hold": 800
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 401,
+      "y": 315,
+      "w": 40,
+      "h": 40,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > input:nth-child(1)"
+     },
+     "hold": 1400
+    },
+    {
+     "do": "say",
+     "text": "…a font, and a welcome in the church’s own words.",
+     "hold": 800
+    },
+    {
+     "do": "scroll",
+     "to": 57
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 416,
+      "y": 431,
+      "w": 448,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > label:nth-child(3) > select:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "scroll",
+     "to": 258
+    },
+    {
+     "do": "say",
+     "text": "Donors see it right away, so they know they’re in the right place.",
+     "hold": 2800
+    }
+   ]
+  },
+  {
+   "id": "campaigns",
+   "title": "Campaigns and pledges",
+   "summary": "Run a campaign with a goal, take pledges, and see every pledge’s progress.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "62451bf247b7",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Hope is raising $2,500 to expand the food pantry this year.",
+     "hold": 2600
+    },
+    {
+     "do": "scroll",
+     "to": 68
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 433,
+      "y": 475,
+      "w": 414,
+      "h": 8,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(3) > div:nth-child(2)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "Every gift to the food pantry counts toward the goal, as it comes in.",
+     "hold": 2800
+    },
+    {
+     "do": "say",
+     "text": "Donors pledge on the giving page and pick how to pay it.",
+     "hold": 2400
+    },
+    {
+     "do": "say",
+     "text": "Rachel sees each pledge, and how much of it is given so far.",
+     "hold": 1000
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 433,
+      "y": 589,
+      "w": 414,
+      "h": 166,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(6) > table:nth-child(1)"
+     },
+     "hold": 2000
+    },
+    {
+     "do": "say",
+     "text": "And one link to share in the bulletin or an email.",
+     "hold": 800
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 687,
+      "y": 548,
+      "w": 117,
+      "h": 20,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(5) > button:nth-child(3)"
+     },
+     "hold": 1800
+    }
+   ]
+  },
+  {
+   "id": "widgets",
+   "title": "Giving on your own website",
+   "summary": "A Give button, a goal bar or a QR code, made for your site and bulletin.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "118ae1ebfa65",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Giving shouldn’t stop at the giving page.",
+     "hold": 2200
+    },
+    {
+     "do": "say",
+     "text": "A Give button for the church’s own website, in your colors.",
+     "hold": 1000
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 665,
+      "y": 219,
+      "w": 470,
+      "h": 158,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1)"
+     },
+     "hold": 1800
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 371,
+      "y": 263,
+      "w": 107,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > button:nth-child(3)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "20b45273b3c2",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "A goal bar shows the pantry campaign’s progress, live.",
+     "hold": 2600
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 482,
+      "y": 263,
+      "w": 107,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > button:nth-child(4)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "c4398313d692",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "And a QR code for the bulletin or the screen on Sunday morning.",
+     "hold": 2800
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 873,
+      "y": 303,
+      "w": 167,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > button:nth-child(1)"
+     },
+     "hold": 1600
+    },
+    {
+     "do": "say",
+     "text": "No web designer needed: copy, paste, done.",
+     "hold": 2400
+    }
+   ]
+  },
+  {
+   "id": "church-statements",
+   "title": "Year-end statements, sent for you",
+   "summary": "Every donor’s statement, previewed and emailed in one go.",
+   "events": [
+    {
+     "do": "show",
+     "screen": "fc64b6f91df7",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "January: every donor needs a giving statement.",
+     "hold": 2400
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 629,
+      "y": 221,
+      "w": 139,
+      "h": 34,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > form:nth-child(2) > fieldset:nth-child(1) > div:nth-child(2) > label:nth-child(4)"
+     }
+    },
+    {
+     "do": "choose",
+     "at": {
+      "x": 273,
+      "y": 295,
+      "w": 357,
+      "h": 36,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > form:nth-child(2) > label:nth-child(2) > select:nth-child(1)"
+     },
+     "label": "2025"
+    },
+    {
+     "do": "click",
+     "at": {
+      "x": 273,
+      "y": 403,
+      "w": 106,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > section:nth-child(2) > form:nth-child(2) > div:nth-child(4) > button:nth-child(1)"
+     }
+    },
+    {
+     "do": "show",
+     "screen": "7ca6fe5df2c3",
+     "scroll": 0
+    },
+    {
+     "do": "show",
+     "screen": "adddeb2244cc",
+     "scroll": 0
+    },
+    {
+     "do": "say",
+     "text": "Rachel previews exactly who gets what before anything goes out.",
+     "hold": 3000
+    },
+    {
+     "do": "say",
+     "text": "She adds a thank-you note, and one click emails every donor their statement.",
+     "hold": 1600
+    },
+    {
+     "do": "scroll",
+     "to": 756
+    },
+    {
+     "do": "type",
+     "at": {
+      "x": 273,
+      "y": 1091,
+      "w": 734,
+      "h": 114,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > label:nth-child(6) > textarea:nth-child(1)"
+     },
+     "text": "Thank you for a generous year!"
+    },
+    {
+     "do": "show",
+     "screen": "a00509e94b23",
+     "scroll": 756
+    },
+    {
+     "do": "scroll",
+     "to": 849
+    },
+    {
+     "do": "highlight",
+     "at": {
+      "x": 273,
+      "y": 1359,
+      "w": 204,
+      "h": 42,
+      "path": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > main:nth-child(3) > div:nth-child(1) > div:nth-child(1) > section:nth-child(3) > div:nth-child(9) > button:nth-child(1)"
+     },
+     "hold": 2200
+    }
+   ]
+  }
+ ],
+ "durationMs": 229770,
+ "music": "“Carefree” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+ "musicFile": "music.webm"
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Coming soon",
+  "intro": "What's on its way to your church. These are our plans for the next releases; they can change as we hear from churches.",
+  "groups": [
+    {
+      "title": "Planned next, for donors",
+      "items": [
+        {
+          "title": "Give without an account",
+          "text": "A first-time visitor gives once without signing in first."
+        },
+        {
+          "title": "Cover the fees",
+          "text": "Donors can choose to add the processing fee, so the church gets their whole gift."
+        },
+        {
+          "title": "A record of stopped gifts",
+          "text": "Donors see when a recurring gift stopped, and why."
+        }
+      ]
+    },
+    {
+      "title": "Planned next, for your church",
+      "items": [
+        {
+          "title": "Checks from a phone photo",
+          "text": "Take a picture of a check and the gift fills itself in."
+        },
+        {
+          "title": "Your own staff list",
+          "text": "Church staff invite and manage their own team, no support call needed."
+        },
+        {
+          "title": "Resend a receipt or statement",
+          "text": "Email one donor their receipt or statement again, in one click."
+        }
+      ]
+    },
+    {
+      "title": "Later, for donors",
+      "items": [
+        {
+          "title": "Make it monthly",
+          "text": "After a one-time gift, donors can turn it into a monthly one in a tap."
+        },
+        {
+          "title": "Share your church's giving page",
+          "text": "The thank-you page makes it easy to pass the giving link to friends and family."
+        },
+        {
+          "title": "Text to give",
+          "text": "Text a keyword to get your church's giving link."
+        },
+        {
+          "title": "Apple Pay and Google Pay",
+          "text": "Give with a tap on a phone, with no card number to type."
+        }
+      ]
+    },
+    {
+      "title": "Later, for your church",
+      "items": [
+        {
+          "title": "The whole giving form on your website",
+          "text": "Donors give start to finish on your church's own site."
+        },
+        {
+          "title": "A QR code you print once",
+          "text": "Change where your bulletin's QR code leads from your settings, without reprinting it."
+        },
+        {
+          "title": "Donor tags and saved lists",
+          "text": "Label donors (volunteers, new members, ...) and keep the lists you use most."
+        },
+        {
+          "title": "Merge duplicate donors",
+          "text": "Find donors entered twice and combine their giving into one record."
+        }
+      ]
+    }
+  ]
+}
